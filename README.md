@@ -20,3 +20,15 @@
 - **Results:** (Add chatbot evaluation results here)
 - **Insights:** Context memory significantly improves user experience.
 - [Notebook Link](phase2_task4.ipynb)
+
+
+
+
+# For Task 1 (BERT Classifier)
+pip install transformers datasets torch scikit-learn gradio accelerate -q
+
+# For Task 3 (Multimodal Data Fusion)
+pip install torch torchvision scikit-learn pandas numpy matplotlib seaborn -q
+
+# For Task 4 (RAG Chatbot)
+pip install langchain langchain-community langchain-huggingface faiss-cpu sentence-transformers huggingface_hub -q
